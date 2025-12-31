@@ -1,0 +1,103 @@
+/* 现代极简风格主题变量 - iOS/OpenAI 风格 */
+
+// ============================================================
+// CSS 变量（现代极简风格）
+// ============================================================
+:root {
+  --bg-color: #F7F7F8;
+  --card-bg: #FFFFFF;
+  --text-main: #333333;
+  --text-sub: #666666;
+  --primary-color: #007AFF;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+// ============================================================
+// Sass 变量（向后兼容）
+// ============================================================
+
+// 主色调 - Apple Blue
+$uni-color-primary: #007AFF;
+$uni-color-primary-light: #E8F4FD;
+$uni-color-primary-dark: #0051D5;
+
+// 辅助色 - Apple System Colors
+$uni-color-success: #34C759; // Apple Green
+$uni-color-warning: #FF9500; // Apple Orange
+$uni-color-error: #FF3B30; // Apple Red
+$uni-color-info: #5AC8FA; // Apple Blue Light
+
+// 文字颜色 - 现代极简风格
+$uni-text-color: #333333; // 主文字
+$uni-text-color-secondary: #666666; // 次要文字
+$uni-text-color-tertiary: #999999; // 三级文字
+$uni-text-color-inverse: #FFFFFF; // 反色文字
+$uni-text-color-placeholder: #999999;
+$uni-text-color-disable: #C7C7CC;
+
+// 背景颜色 - 现代极简风格
+$uni-bg-color: #FFFFFF;
+$uni-bg-color-grey: #F7F7F8; // OpenAI 同款淡灰
+$uni-bg-color-hover: #F2F2F7; // 点击状态
+$uni-bg-color-mask: rgba(0, 0, 0, 0.4); // 遮罩
+$uni-bg-color-card: #FFFFFF; // 卡片背景（纯白）
+
+// 边框颜色
+$uni-border-color: rgba(0, 0, 0, 0.1); // 更柔和的边框
+$uni-border-color-light: rgba(0, 0, 0, 0.05);
+
+// 图片默认大小
+$uni-img-size-sm: 20px;
+$uni-img-size-base: 26px;
+$uni-img-size-lg: 40px;
+
+// Font Size - Apple Typography Scale
+$uni-font-size-xs: 11px;
+$uni-font-size-sm: 13px;
+$uni-font-size-base: 15px;
+$uni-font-size-lg: 17px;
+$uni-font-size-xl: 20px;
+$uni-font-size-xxl: 24px;
+$uni-font-size-xxxl: 28px;
+
+// Border Radius - Apple Style (更大的圆角)
+$uni-border-radius-xs: 4px;
+$uni-border-radius-sm: 8px;
+$uni-border-radius-base: 12px;
+$uni-border-radius-lg: 16px;
+$uni-border-radius-xl: 20px;
+$uni-border-radius-xxl: 24px;
+$uni-border-radius-circle: 50%;
+
+// Horizontal spacing
+$uni-spacing-row-xs: 4px;
+$uni-spacing-row-sm: 8px;
+$uni-spacing-row-base: 16px;
+$uni-spacing-row-lg: 24px;
+$uni-spacing-row-xl: 32px;
+
+// Vertical spacing
+$uni-spacing-col-xs: 4px;
+$uni-spacing-col-sm: 8px;
+$uni-spacing-col-base: 16px;
+$uni-spacing-col-lg: 24px;
+$uni-spacing-col-xl: 32px;
+
+// Transparency
+$uni-opacity-disabled: 0.3;
+$uni-opacity-hover: 0.8;
+$uni-opacity-pressed: 0.6;
+
+// Shadow - 现代极简风格（高级弥散阴影）
+$uni-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+$uni-shadow-base: 0 2px 8px rgba(0, 0, 0, 0.04);
+$uni-shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.06);
+$uni-shadow-xl: 0 8px 24px rgba(0, 0, 0, 0.08);
+$uni-shadow-card: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+// Blur - 毛玻璃效果
+$uni-blur-sm: blur(10px);
+$uni-blur-base: blur(20px);
+$uni-blur-lg: blur(40px);
+
+

@@ -1,0 +1,14 @@
+{
+  "name": "ai_search",
+  "version": "1.0.0",
+  "description": "基于 DeepSeek 的 RAG 问答云函数",
+  "main": "index.js",
+  "dependencies": {
+    "@qiun/ucharts": "^2.5.0-20230101",
+    "axios": "^1.6.7",
+    "dayjs": "^1.11.10",
+    "openai": "^4.28.0"
+  },
+  "author": "",
+  "license": "ISC"
+}

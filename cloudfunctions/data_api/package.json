@@ -1,0 +1,12 @@
+{
+  "name": "data_api",
+  "version": "1.0.0",
+  "description": "考研数据结构化查询接口",
+  "main": "index.js",
+  "dependencies": {
+    "dayjs": "^1.11.10"
+  },
+  "author": "",
+  "license": "ISC"
+}
+
